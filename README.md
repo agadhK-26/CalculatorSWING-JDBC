@@ -1,0 +1,1 @@
+A visually appealing Java Swing-based Smart Calculator with a colorful interface, supporting addition, subtraction, multiplication, and division. It saves calculation history in a MySQL database, allowing users to track recent calculations with an intuitive and responsive design.
